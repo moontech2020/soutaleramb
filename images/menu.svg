@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="32" height="32">
+<path d="M0 0 C10.56 0 21.12 0 32 0 C32 1.32 32 2.64 32 4 C21.44 4 10.88 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FFFFFF" transform="translate(0,14)"/>
+<path d="M0 0 C10.56 0 21.12 0 32 0 C32 1.32 32 2.64 32 4 C21.44 4 10.88 4 0 4 C0 2.68 0 1.36 0 0 Z " fill="#FFFFFF" transform="translate(0,4)"/>
+<path d="M0 0 C10.56 0 21.12 0 32 0 C32 0.99 32 1.98 32 3 C21.44 3 10.88 3 0 3 C0 2.01 0 1.02 0 0 Z " fill="#FFFFFF" transform="translate(0,25)"/>
+</svg>
